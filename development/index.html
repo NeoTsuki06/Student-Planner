@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student Planner</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><strong>Student Planner</strong><span>Мой учебный план</span></header><main>
+<div class="toolbar"><div><h1>Учебные задачи</h1><p>Планирование заданий и сроков</p></div><button id="add" class="primary">+ Добавить задачу</button></div>
+<div class="filters"><label>Предмет<select id="subject"><option value="">Все предметы</option></select></label><label>Статус<select id="filter"><option value="">Все статусы</option><option>Запланировано</option><option>В работе</option><option>Выполнено</option></select></label></div>
+<div id="stats" class="stats" aria-live="polite"></div><section id="tasks" aria-label="Список задач"></section>
+<footer>Данные хранятся локально в браузере.</footer></main>
+<dialog id="editor"><form id="form"><h2 id="editor-title">Новая задача</h2><label>Название<input name="title" required maxlength="120"></label><label>Предмет<input name="subject" required maxlength="80"></label><label>Срок<input name="due" type="date" required></label><label>Статус<select name="status"><option>Запланировано</option><option>В работе</option><option>Выполнено</option></select></label><div class="actions"><button type="submit" class="primary">Сохранить</button><button type="button" id="cancel">Отмена</button></div></form></dialog>
+</body></html>
